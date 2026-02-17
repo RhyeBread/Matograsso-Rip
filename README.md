@@ -30,5 +30,22 @@ Finally, the series name: It really doesn't matter. Just as long as you can reco
 ```
 Enter series abbreviation: DPDA
 ```
+And now here's an example of how this code would look (Note that it doesn't have "\\\\" at the end of the path. However, it's mearly cosmetic; it shouldn't have any real effect on the file name):
+```cmd
+Enter download path: C:\\raws\\
+Enter chapter URL: https://matogrosso.jp/serial/dampier_01-97/   
+Enter series abbreviation: DPDA
+Path: C:\\raws\\DPDA_0.jpg
+Image #0 successfully downloaded.
+Path: C:\\raws\\DPDA_1.jpg
+Image #1 successfully downloaded.
+Path: C:\\raws\\DPDA_2.jpg
+Image #2 successfully downloaded.
+Path: C:\\raws\\DPDA_3.jpg
+Image #3 successfully downloaded.
+[...]
+All images have been downloaded.
+```
+
 ## Author's Note ##
 Should any mishaps occur, let me know. Since this is basically an amateur program, there's probably some bugs. Any feedback would be nice too!
